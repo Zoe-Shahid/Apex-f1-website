@@ -41,7 +41,7 @@ Download or clone the repository and open `index.html` in any browser.
 
 This project was built together by three people:
 
-- **Alina Wasim** (home page, pages 1 and 2): [GitHub](https://github.com/alina-username)
+- **Alina Wasim** (home page, pages 1 and 2): [GitHub](https://github.com/Aleena-Wasim)
 - **Zoeya Shahid** (pages 3 and 4): [GitHub](https://github.com/Zoe-Shahid)
 - **Aman Fatma** (pages 5 and 6): [GitHub](https://github.com/aman-username)
 
