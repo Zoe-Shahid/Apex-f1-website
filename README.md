@@ -5,7 +5,7 @@ their drivers, championship records and official links.
 
 **First semester, end-of-semester project for Information and Communication Technology (ICT).**
 
-🔗 **Live site:** https://YOUR-USERNAME.github.io/apex-f1-website/
+🔗 **Live site:** https://zoe-shahid.github.io/Apex-f1-website/
 
 ## Pages
 
