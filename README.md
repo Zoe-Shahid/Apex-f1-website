@@ -37,11 +37,13 @@ Download or clone the repository and open `index.html` in any browser.
 
 ## Team
 
-| Member | Pages |
-|---|---|
-| Alina Wasim | Home, 1, 2 |
-| Zoeya Shahid | 3, 4 |
-| Aman Fatma | 5, 6 |
+## Team
+
+This project was built together by three people:
+
+- **Alina Wasim** (home page, pages 1 and 2): [GitHub](https://github.com/alina-username)
+- **Zoeya Shahid** (pages 3 and 4): [GitHub](https://github.com/Zoe-Shahid)
+- **Aman Fatma** (pages 5 and 6): [GitHub](https://github.com/aman-username)
 
 ## What we learned
 
