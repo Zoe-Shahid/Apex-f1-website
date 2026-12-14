@@ -52,5 +52,4 @@ and merging three people's work into one consistent site.
 
 A student project made for educational purposes. Not affiliated with Formula 1.
 Team names, logos and images belong to their respective owners.
-A student project made for educational purposes. Not affiliated with Formula 1.
-Team names, logos and images belong to their respective owners.
+
