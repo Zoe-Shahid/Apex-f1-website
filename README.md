@@ -43,7 +43,7 @@ This project was built together by three people:
 
 - **Alina Wasim** (home page, pages 1 and 2): [GitHub](https://github.com/Aleena-Wasim)
 - **Zoeya Shahid** (pages 3 and 4): [GitHub](https://github.com/Zoe-Shahid)
-- **Aman Fatma** (pages 5 and 6): [GitHub](https://github.com/aman-username)
+- **Aman Fatma** (pages 5 and 6): [GitHub](https://github.com/Amaanfatima-web)
 
 ## What we learned
 
